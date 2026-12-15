@@ -34,48 +34,57 @@
 
 <section class="group wrap" id="work">
   <h2>At work</h2>
-  <p>Case studies without code. The code belongs to my employer, and I’ve left out company and customer names.</p>
+  <p>Case studies without code. The code belongs to my employer, and I’ve left out company, product and customer names.</p>
 </section>
 
 <section class="project wrap lead" id="testing">
   <div>
     <h3>Automated acceptance testing</h3>
-    <p class="what">AI agents and n8n now do most of the testing every project needs before it ships to a customer.</p>
+    <p class="what">We test every system before it ships to a customer. That used to take 10 hours of hands-on work per project. With the automation I built, it takes one.</p>
   </div>
-  <div class="bars" role="img" aria-label="Hands-on testing time per project went from more than 10 hours to about 1 hour.">
+  <div class="bars" role="img" aria-label="Hands-on testing time per project went from 10 hours to 1 hour.">
     <p>Hands-on time per project</p>
-    <div class="before"><i></i><span><b>10+ hours</b> before</span></div>
-    <div class="after"><i></i><span><b>About 1 hour</b> now</span></div>
+    <div class="before"><i></i><span><b>10 hours</b> before</span></div>
+    <div class="after"><i></i><span><b>1 hour</b> now</span></div>
   </div>
   <div class="cols">
     <div>
       <h4>The problem</h4>
-      <p>Acceptance testing and quality checks took an engineer more than 10 hours of hands-on work, on every project.</p>
+      <p>An engineer worked through a long checklist by hand: check the hardware, put content on the displays, restart everything, make sure it all came back, and write up the results.</p>
     </div>
     <div>
       <h4>What I built</h4>
-      <p>A pipeline that runs the tests, quality checks and security scans. It also creates the project’s Asana tasks and writes its Confluence documentation.</p>
+      <p>A pipeline that sets up the displays, runs the tests, keeps the system under load for 24 hours, then does the quality checks and a security scan. It takes photos as evidence and fills in the test form.</p>
+    </div>
+    <div>
+      <h4>What the AI does</h4>
+      <p>Scripts run the tests, so the results are repeatable. Claude drafts the display layouts from the project drawings, reads through the logs and suggests why something failed.</p>
+    </div>
+    <div>
+      <h4>What people still do</h4>
+      <p>An engineer approves four steps on each project and signs the final form. The automation can’t change an answer a person gave. Projects on isolated networks are still tested by hand.</p>
     </div>
   </div>
-  <p class="tech">AI agents, n8n, security scanning, Asana, Confluence</p>
+  <p>A few dozen projects have gone through it so far, and the full rollout is planned for 2027.</p>
+  <p class="tech">PowerShell, Python, Claude, n8n, PostgreSQL, Docker, Tenable, Asana, Microsoft Teams</p>
 </section>
 
 <section class="project wrap lead" id="platform">
   <div>
-    <h3>Per-customer AI workflow platform</h3>
-    <p class="what">A customer-facing product that went from proof of concept to production, with five customers onboarded since September 2026.</p>
+    <h3>AI workflow platform</h3>
+    <p class="what">A product that customers use to run AI workflows, either hosted by us or on their own servers. It went from proof of concept to production, and five customers have come on board since September 2026.</p>
   </div>
   <div class="cols">
     <div>
       <h4>The problem</h4>
-      <p>A proof of concept only has to work once. A product has to be set up for each new customer, and then kept running.</p>
+      <p>Each customer gets their own setup. Some want us to host it. Others need it on their own hardware, sometimes with no internet connection.</p>
     </div>
     <div>
       <h4>My part</h4>
-      <p>I own the backend infrastructure and the deployment automation. It’s a multi-tenant platform on AWS, and I wrote the scripts that deploy it.</p>
+      <p>I own the backend infrastructure, and I wrote the original deployment tool that we use for both. It checks the server, installs everything the platform needs and sets up backups. For sites with no internet, it builds an offline package to bring along.</p>
     </div>
   </div>
-  <p class="tech">AWS, Linux, multi-tenant infrastructure, deployment automation</p>
+  <p class="tech">AWS, Linux, Docker, Hyper-V, PowerShell, Bash</p>
 </section>
 
 <section class="group wrap" id="own">
@@ -185,9 +194,9 @@
 <section class="how" id="how">
   <div class="wrap">
     <h2>How I work</h2>
-    <p class="what">I decide what gets built, how it’s designed and how it runs. On my personal projects Claude writes much of the code with me, and the commit history says so.</p>
+    <p class="what">I decide what gets built, how it’s designed and how it runs. Claude writes much of the code with me, at work and on my own projects.</p>
     <div class="cols">
-      <div><h3>The architecture is my call</h3><p>In the assistant, I had ordinary code do the watching and kept Claude for the emails that rules can’t judge. That decision is what keeps it cheap to run.</p></div>
+      <div><h3>I make the design decisions</h3><p>In the assistant, I had ordinary code do the watching and kept Claude for the emails that rules can’t judge. That decision is what keeps it cheap to run.</p></div>
       <div><h3>AI gets limits first</h3><p>The assistant’s Claude has no tools and a daily cap on calls. In Fitness Sync, Claude drafts changes to my routine and I review them.</p></div>
       <div><h3>Releases are automatic</h3><p>A push to the assistant runs its tests, builds an image and deploys it to my server.</p></div>
       <div><h3>I run what I build</h3><p>These projects run on my own hardware, every day. Watchdogs, backups and stale-data checks tell me when something breaks.</p></div>
