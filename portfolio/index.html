@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Frank Zotynia: projects</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Software projects by Frank Zotynia, built with Claude: desktop widgets, a low-cost assistant, a fitness data platform and more.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..800&display=swap">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to projects</a>
+
+<header class="hero">
+  <nav class="wrap" aria-label="Main">
+    <a class="name" href="#top">Frank Zotynia</a>
+    <div>
+      <a href="#projects">Projects</a>
+      <a href="#how">How I work</a>
+      <a href="https://github.com/frankzotynia10">GitHub</a>
+    </div>
+  </nav>
+  <div class="wrap intro" id="top">
+    <h1>Software for my desk, my servers and my training</h1>
+    <p>I’m Frank Zotynia. When something I use every day falls short, I work out what it should do and build it with Claude. Here are four of those projects.</p>
+  </div>
+  <figure class="edge">
+    <div class="screen">
+      <picture>
+        <source media="(max-width: 700px)" srcset="img/edge-strip-small.webp" width="1032" height="864">
+        <img src="img/edge-strip.webp" width="2880" height="810" alt="A wide touchscreen showing widgets for Claude Code sessions, home servers, Garmin health data and the weather">
+      </picture>
+    </div>
+    <figcaption class="wrap">Widgets from the first project below, running on sample data.</figcaption>
+  </figure>
+</header>
+
+<main id="main">
+<div id="projects"></div>
+
+<!-- To add a project, copy one <section class="project"> block. Add class "flip" to swap the sides. -->
+
+<section class="project wrap lead" id="edge-widgets">
+  <div>
+    <h2>Xeneon Edge widgets</h2>
+    <p class="what">Twelve touch widgets for a Corsair Xeneon Edge, the long, thin screen that sits under a monitor.</p>
+    <p class="links"><a href="https://github.com/frankzotynia10/Xenon-Edge-Widgets">View the code</a></p>
+  </div>
+  <div class="cols">
+    <div>
+      <h3>The problem</h3>
+      <p>A widget on this screen can’t start programs or read other apps. That rules out most of what I wanted: Discord and Teams controls, live server status, and a signal when Claude Code is waiting on me.</p>
+    </div>
+    <div>
+      <h3>What I built</h3>
+      <p>One background helper in Node.js does that work and passes it to the widgets over local connections only. A watchdog restarts the helper if it stops answering.</p>
+      <p>I then built an Electron dashboard that runs every widget without Corsair’s own software, with several pages and a layout editor.</p>
+    </div>
+  </div>
+  <p class="tech">JavaScript, Node.js, Electron, WebSockets, PowerShell</p>
+</section>
+
+<section class="project wrap" id="assistant">
+  <div class="text">
+    <h2>Claude Assistant</h2>
+    <p class="what">A self-hosted assistant that watches my mail, calendars, pull requests and tasks, and messages me when something needs me.</p>
+    <h3>The problem</h3>
+    <p>Having an AI model read everything, all day, costs a lot, and most of what it reads doesn’t matter.</p>
+    <h3>What I built</h3>
+    <p>Ordinary code does the watching, every 20 minutes, at no AI cost. Rules settle the clear cases, such as calendar conflicts, failing builds and due dates. Claude sees only the emails the rules can’t judge, with a hard daily limit on calls.</p>
+    <p>Claude runs with no tools, so it can’t send, reply or change anything. The app installs on a phone’s home screen and sends push notifications.</p>
+    <p class="tech">Python, FastAPI, Claude, Docker, GitHub Actions, web push</p>
+    <p class="links"><a href="https://github.com/frankzotynia10/claude-assistant">View the code</a></p>
+  </div>
+  <figure class="phone">
+    <img loading="lazy" src="img/assistant.webp" width="800" height="1640" alt="The assistant’s inbox on a phone, with three items under Needs you and more under Worth a look">
+    <figcaption>The inbox, with sample data.</figcaption>
+  </figure>
+</section>
+
+<section class="dark" id="fitness">
+  <div class="wrap project lead">
+    <div>
+      <h2>Fitness Sync</h2>
+      <p class="what">A data platform that puts my training, sleep, recovery and nutrition in one database, where Claude can answer questions about all of it.</p>
+      <p class="links"><a href="https://github.com/frankzotynia10/fitness-sync">View the code</a></p>
+    </div>
+    <div class="flow" role="img" aria-label="Garmin, Hevy, Strava and an iPhone shortcut feed a PostgreSQL database. Claude reads it through 53 tools.">
+      <ul>
+        <li><b>Garmin</b> sleep, HRV, recovery</li>
+        <li><b>Hevy</b> lifting sets and weights</li>
+        <li><b>Strava</b> rides and power data</li>
+        <li><b>iPhone shortcut</b> nutrition</li>
+      </ul>
+      <i></i>
+      <div class="db"><b>PostgreSQL</b> on my own server</div>
+      <i></i>
+      <div class="ai"><b>Claude</b> reads it through <strong>53</strong> purpose-built tools</div>
+    </div>
+    <div class="cols">
+      <div>
+        <h3>The problem</h3>
+        <p>Each app knows one part of the story. None of them can tell me whether a bad ride followed a bad week of sleep.</p>
+      </div>
+      <div>
+        <h3>What I built</h3>
+        <p>Containers sync each service on a schedule, and an MCP server gives Claude access to the results. Claude can also draft changes to my lifting routine as proposals for me to review.</p>
+        <p>Workflows in n8n deploy new versions, restart failed containers, back up the database and alert me when data goes stale.</p>
+      </div>
+    </div>
+    <p class="tech">Python, PostgreSQL, MCP, Docker, n8n, GitHub Actions</p>
+    <p class="note">It also uses <a href="https://github.com/frankzotynia10/hevy2garmin">my fork</a> of <a href="https://github.com/drkostas/hevy2garmin">hevy2garmin</a>, an open-source project by Kostas Georgiou. My fork adds automated builds and deployment.</p>
+  </div>
+</section>
+
+<section class="project wrap flip" id="zwift">
+  <div class="text">
+    <h2>Zwift to Garmin Sync</h2>
+    <p class="what">A Windows tray app that keeps indoor rides from Zwift matched up with Garmin Connect.</p>
+    <h3>The problem</h3>
+    <p>The copy Zwift uploads doesn’t count toward Garmin challenges. A script can replace it, but when the Garmin login expires, rides quietly stop syncing.</p>
+    <h3>What I built</h3>
+    <p>The app syncs each ride when Zwift closes, then shows the status of every ride from the last 30 days and can repair the ones that went wrong. It checks the login hourly and alerts my phone once per failure, not once per attempt.</p>
+    <p class="tech">Python, Tkinter, PowerShell, Garmin Connect, ntfy</p>
+    <p class="links"><a href="https://github.com/frankzotynia10/zwift-garmin-sync">View the code</a></p>
+  </div>
+  <figure>
+    <img loading="lazy" src="img/zwift-sync.webp" width="1042" height="744" alt="The app’s window, with login, Zwift and last sync status above a list of rides">
+    <figcaption>One ride still has Zwift’s copy, and the app can fix it.</figcaption>
+  </figure>
+</section>
+
+<section class="how" id="how">
+  <div class="wrap">
+    <h2>How I work with Claude</h2>
+    <p class="what">I choose the problem and set the limits. Claude writes much of the code with me, and the commit history says so.</p>
+    <div class="cols three">
+      <div><h3>Limits come first</h3><p>In the assistant, Claude has no tools and a daily cap on calls, and the widget helper listens only on the PC it runs on.</p></div>
+      <div><h3>Tests and builds are automatic</h3><p>A push to the assistant runs its tests, builds an image and deploys it to my server.</p></div>
+      <div><h3>Failures have to be visible</h3><p>Watchdogs, stale-data checks and phone alerts tell me when something breaks, without repeating themselves.</p></div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="wrap">
+  <p><b>Frank Zotynia</b></p>
+  <p><a href="https://github.com/frankzotynia10">github.com/frankzotynia10</a></p>
+  <p class="fine">Personal projects, not affiliated with Corsair, Garmin, Zwift, Strava, Hevy, Discord or Anthropic.</p>
+</footer>
+</body>
+</html>
