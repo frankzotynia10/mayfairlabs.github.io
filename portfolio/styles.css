@@ -27,7 +27,7 @@ h3 { font-size: 17px; font-weight: 700; margin: 0 0 .3em; }
 /* Hero: the colour field ends halfway down the screen */
 .hero { background: linear-gradient(var(--sun) calc(100% - 150px), var(--paper) 0); }
 nav { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0 24px; padding-block: 16px; }
-nav div { display: flex; gap: 24px; }
+nav div { display: flex; flex-wrap: wrap; gap: 0 24px; }
 nav a { color: var(--ink); text-decoration: none; font-weight: 550; display: inline-flex; align-items: center; min-height: 44px; }
 nav a:hover { text-decoration: underline; }
 nav .name { font-weight: 750; font-stretch: 112%; }
@@ -86,6 +86,6 @@ footer a { display: inline-flex; align-items: center; min-height: 44px; }
 @media (max-width: 700px) {
   .edge { padding-inline: 18px; }
   .edge figcaption { padding-inline: 0; }
-  nav div { gap: 18px; }
+  nav div { gap: 0 16px; }
 }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
