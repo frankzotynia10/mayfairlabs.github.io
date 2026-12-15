@@ -1,5 +1,4 @@
 # Publishes the portfolio/ folder to mayfairlabs.net.
-# The Jekyll docs source stays in this repo but isn't published.
 name: Deploy portfolio
 on:
   push:
