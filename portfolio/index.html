@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <title>Frank Zotynia: projects</title>
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Frank Zotynia builds AI automation and the infrastructure it runs on. Case studies from work, and personal projects with code.">
+<meta name="description" content="Frank Zotynia is an infrastructure engineer specializing in AI automation. Samples of professional work and personal projects.">
 <link rel="icon" href="/favicon.ico" sizes="32x32">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
@@ -27,7 +27,7 @@
     </div>
   </nav>
   <div class="wrap intro" id="top">
-    <h1>I’m an infrastructure engineer who builds AI automation and the systems it runs on.</h1>
+    <h1>I’m an infrastructure engineer specializing in AI automation.</h1>
   </div>
 </header>
 
@@ -37,13 +37,13 @@
 
 <section class="group wrap" id="work">
   <h2>At work</h2>
-  <p>Case studies without code. The code belongs to my employer, and I’ve left out company, product and customer names.</p>
+  <p>These are some samples of my work. The code is not included because it is proprietary.</p>
 </section>
 
 <section class="project wrap lead" id="testing">
   <div>
     <h3>Automated acceptance testing</h3>
-    <p class="what">We test every system before it ships to a customer. That used to take 10 hours of hands-on work per project. With the automation I built, it takes one.</p>
+    <p class="what">Using automation I established, system testing and QC now take one hour of hands-on work instead of 10.</p>
   </div>
   <div class="bars" role="img" aria-label="Hands-on testing time per project went from 10 hours to 1 hour.">
     <p>Hands-on time per project</p>
@@ -52,54 +52,54 @@
   </div>
   <div class="cols">
     <div>
-      <h4>The problem</h4>
-      <p>An engineer worked through a long checklist by hand: check the hardware, put content on the displays, restart everything, make sure it all came back, and write up the results.</p>
+      <h4>The Challenge</h4>
+      <p>An extensive engineering checklist needed to be completed manually for every project, including:</p>
+      <ul>
+        <li>Checking the hardware</li>
+        <li>Putting content on the displays</li>
+        <li>Restarting every system and confirming it recovered</li>
+        <li>Writing up the results</li>
+      </ul>
     </div>
     <div>
-      <h4>What I built</h4>
-      <p>A pipeline that sets up the displays, runs the tests, keeps the system under load for 24 hours, then does the quality checks and a security scan. It takes photos as evidence and fills in the test form.</p>
-    </div>
-    <div>
-      <h4>What the AI does</h4>
-      <p>Scripts run the tests, so the results are repeatable. Claude drafts the display layouts from the project drawings, reads through the logs and suggests why something failed.</p>
-    </div>
-    <div>
-      <h4>What people still do</h4>
-      <p>An engineer approves four steps on each project and signs the final form. The automation can’t change an answer a person gave.</p>
+      <h4>My Solution</h4>
+      <p>I developed a system using AI that sets up the displays, runs scripts to handle the tests previously done manually, keeps everything running at full load for 24 hours, and performs QC and a security scan. Upon completion, the system provides photographic evidence and completes the test form. It also scans the logs and suggests possible causes of any failure.</p>
+      <p>An engineer approves four key steps along the way and verifies the final output. Everything in between is automated. A few dozen projects have been tested this way so far.</p>
     </div>
   </div>
-  <p>A few dozen projects have gone through it so far.</p>
-  <p class="tech">PowerShell, Python, Claude, n8n, PostgreSQL, Docker, Tenable, Asana, Microsoft Teams</p>
+  <p class="tech"><b>Built with:</b> PowerShell, Python, Claude, n8n, PostgreSQL, Docker, Tenable, Asana, Microsoft Teams</p>
 </section>
 
 <section class="project wrap lead" id="platform">
   <div>
     <h3>AI workflow platform</h3>
-    <p class="what">A product that customers use to run AI workflows, either hosted by us or on their own servers. It went from proof of concept to production, and five customers have come on board since September 2026.</p>
+    <p class="what">My company offers a product that customers use to automate routine work with AI. I helped take it from proof of concept to production, and five customers have come on board since September 2026.</p>
   </div>
   <div class="cols">
     <div>
-      <h4>The problem</h4>
-      <p>Each customer gets their own setup. Some want us to host it. Others want it on-premises, on their own servers.</p>
+      <h4>The Challenge</h4>
+      <p>Every customer needs their own copy of the product. Some want us to host it in the cloud, while others want it on their own servers. Either way, each copy has to be installed, configured, and backed up.</p>
     </div>
     <div>
-      <h4>My part</h4>
-      <p>I own the backend infrastructure, and I wrote the original deployment tool that we use for both. It checks the server, installs everything the platform needs and sets up backups.</p>
+      <h4>My Solution</h4>
+      <p>I wrote the original tool that handles the installation for both types of customers. It checks the server, installs everything the product needs, and sets up backups. I also manage the infrastructure behind the product.</p>
     </div>
   </div>
-  <p class="tech">AWS, Linux, Docker, Hyper-V, PowerShell, Bash</p>
+  <p class="tech"><b>Built with:</b> AWS, Linux, Docker, Hyper-V, PowerShell, Bash</p>
 </section>
 
-<section class="group wrap" id="own">
-  <h2>On my own time</h2>
-  <p>Personal projects that I design, build and run myself. The code for all of them is on GitHub.</p>
+<section class="dark" id="own">
+  <div class="wrap group">
+    <h2>On my own time</h2>
+    <p>These are personal projects that I design, build, and run myself. The code for all of them is on GitHub.</p>
+  </div>
 </section>
 
-<section class="dark" id="fitness">
+<section id="fitness">
   <div class="wrap project lead">
     <div>
       <h3>Fitness Sync</h3>
-      <p class="what">A data platform that puts my training, sleep, recovery and nutrition in one database, where Claude can answer questions about all of it.</p>
+      <p class="what">A platform that compiles my training, sleep, recovery, and nutrition data in one place. I can then utilize AI to digest the information to answer questions and provide guidance.</p>
       <p class="links"><a href="https://github.com/frankzotynia10/fitness-sync">View the code</a></p>
     </div>
     <div class="flow" role="img" aria-label="Garmin, Hevy, Strava and an iPhone shortcut feed a PostgreSQL database. Claude reads it through 53 tools.">
@@ -116,16 +116,16 @@
     </div>
     <div class="cols">
       <div>
-        <h4>The problem</h4>
-        <p>Each app knows one part of the story. None of them can tell me whether a bad ride followed a bad week of sleep.</p>
+        <h4>The Challenge</h4>
+        <p>Each app only tracks one part of my training. None of them can tell me whether a bad ride followed a bad week of sleep.</p>
       </div>
       <div>
-        <h4>What I built</h4>
-        <p>Containers sync each service on a schedule, and an MCP server gives Claude access to the results. Claude can also draft changes to my lifting routine as proposals for me to review.</p>
-        <p>Workflows in n8n deploy new versions, restart failed containers, back up the database and alert me when data goes stale.</p>
+        <h4>My Solution</h4>
+        <p>The platform syncs data from each app on a schedule and gives AI access to the results. AI can also draft changes to my lifting routine for me to review.</p>
+        <p>Automated workflows install new versions, restart anything that fails, back up the database, and alert me when the data is out of date.</p>
       </div>
     </div>
-    <p class="tech">Python, PostgreSQL, MCP, Docker, n8n, GitHub Actions</p>
+    <p class="tech"><b>Built with:</b> Python, PostgreSQL, Claude, MCP, Docker, n8n, GitHub Actions</p>
     <p class="note">It also uses <a href="https://github.com/frankzotynia10/hevy2garmin">my fork</a> of <a href="https://github.com/drkostas/hevy2garmin">hevy2garmin</a>, an open-source project by Kostas Georgiou. My fork adds automated builds and deployment.</p>
   </div>
 </section>
@@ -133,42 +133,42 @@
 <section class="project wrap" id="assistant">
   <div class="text">
     <h3>Claude Assistant</h3>
-    <p class="what">A self-hosted assistant that watches my mail, calendars, pull requests and tasks, and messages me when something needs me.</p>
-    <h4>The problem</h4>
-    <p>Having an AI model read everything, all day, costs a lot, and most of what it reads doesn’t matter.</p>
-    <h4>What I built</h4>
-    <p>Ordinary code does the watching, every 20 minutes, at no AI cost. Rules settle the clear cases, such as calendar conflicts, failing builds and due dates. Claude sees only the emails the rules can’t judge, with a hard daily limit on calls.</p>
-    <p>Claude runs with no tools, so it can’t send, reply or change anything. The app installs on a phone’s home screen and sends push notifications.</p>
-    <p class="tech">Python, FastAPI, Claude, Docker, GitHub Actions, web push</p>
+    <p class="what">A self-hosted assistant that tracks my emails, calendars, pull requests, and tasks. If something needs my attention, it will alert me.</p>
+    <h4>The Challenge</h4>
+    <p>Typically, an AI tracker of this kind would be time and cost prohibitive given the volume of what is being tracked.</p>
+    <h4>My Solution</h4>
+    <p>I created the system to utilize basic code to parse through the materials every 20 minutes. Rules settle the simple cases like calendar conflicts, build fails, and project due dates. AI is only applied to the emails the rules cannot judge.</p>
+    <p>The AI cannot send, reply to, or change anything. The app installs on a phone’s home screen and sends push notifications.</p>
+    <p class="tech"><b>Built with:</b> Python, FastAPI, Claude, Docker, GitHub Actions, web push</p>
     <p class="links"><a href="https://github.com/frankzotynia10/claude-assistant">View the code</a></p>
   </div>
   <figure class="phone">
     <img loading="lazy" src="img/assistant.webp" width="800" height="1640" alt="The assistant’s inbox on a phone, with three items under Needs you and more under Worth a look">
-    <figcaption>The inbox, with sample data.</figcaption>
+    <figcaption>The inbox, shown with sample data.</figcaption>
   </figure>
 </section>
 
 <section class="project wrap flip" id="zwift">
   <div class="text">
     <h3>Zwift to Garmin Sync</h3>
-    <p class="what">A Windows tray app that keeps indoor rides from Zwift matched up with Garmin Connect.</p>
-    <h4>The problem</h4>
-    <p>The copy Zwift uploads doesn’t count toward Garmin challenges. A script can replace it, but when the Garmin login expires, rides quietly stop syncing.</p>
-    <h4>What I built</h4>
-    <p>The app syncs each ride when Zwift closes, then shows the status of every ride from the last 30 days and can repair the ones that went wrong. It checks the login hourly and alerts my phone once per failure, not once per attempt.</p>
-    <p class="tech">Python, Tkinter, PowerShell, Garmin Connect, ntfy</p>
+    <p class="what">A Windows tray app that syncs Zwift rides with Garmin Connect.</p>
+    <h4>The Challenge</h4>
+    <p>Garmin does not count rides uploaded by Zwift towards its challenges. A script can be used to rectify this, but will ultimately fail when the Garmin login expires.</p>
+    <h4>My Solution</h4>
+    <p>Upon closing Zwift, the app will sync each ride and display the status of every ride from the last 30 days. It can repair any failed sync. It checks the login hourly and will send an alert once per failure.</p>
+    <p class="tech"><b>Built with:</b> Python, Tkinter, PowerShell, Garmin Connect, ntfy</p>
     <p class="links"><a href="https://github.com/frankzotynia10/zwift-garmin-sync">View the code</a></p>
   </div>
   <figure>
     <img loading="lazy" src="img/zwift-sync.webp" width="1042" height="744" alt="The app’s window, with login, Zwift and last sync status above a list of rides">
-    <figcaption>One ride still has Zwift’s copy, and the app can fix it.</figcaption>
+    <figcaption>The app flags a ride that has not synced correctly. Shown with sample data.</figcaption>
   </figure>
 </section>
 
 <section class="project wrap lead" id="edge-widgets">
   <div>
     <h3>Xeneon Edge widgets</h3>
-    <p class="what">Twelve touch widgets for a Corsair Xeneon Edge, the long, thin screen that sits under a monitor.</p>
+    <p class="what">12 touch widgets to be used on a Corsair Xeneon Edge.</p>
     <p class="links"><a href="https://github.com/frankzotynia10/Xeneon-Edge-Widgets">View the code</a></p>
   </div>
 <figure class="edge">
@@ -178,31 +178,31 @@
         <img loading="lazy" src="img/edge-strip.webp" width="2880" height="810" alt="A wide touchscreen showing widgets for Claude Code sessions, home servers, Garmin health data and the weather">
       </picture>
     </div>
-    <figcaption>The widgets running on sample data.</figcaption>
+    <figcaption>The widgets, shown with sample data.</figcaption>
   </figure>
   <div class="cols">
     <div>
-      <h4>The problem</h4>
-      <p>A widget on this screen can’t start programs or read other apps. That rules out most of what I wanted: Discord and Teams controls, live server status, and a signal when Claude Code is waiting on me.</p>
+      <h4>The Challenge</h4>
+      <p>Widgets on this screen are unable to run programs or read other apps. This prevented me from being able to utilize the screen to control Discord and Teams, access live server statuses, and see alerts from my other programs.</p>
     </div>
     <div>
-      <h4>What I built</h4>
-      <p>One background helper in Node.js does that work and passes it to the widgets over local connections only. A watchdog restarts the helper if it stops answering.</p>
-      <p>I then built an Electron dashboard that runs every widget without Corsair’s own software, with several pages and a layout editor.</p>
+      <h4>My Solution</h4>
+      <p>A single Node.js background helper enables this capability. It connects with the widgets over local connections only, and a watchdog restarts the helper if needed.</p>
+      <p>I then created an Electron dashboard that runs the widgets independently of Corsair software.</p>
     </div>
   </div>
-  <p class="tech">JavaScript, Node.js, Electron, WebSockets, PowerShell</p>
+  <p class="tech"><b>Built with:</b> JavaScript, Node.js, Electron, WebSockets, PowerShell</p>
 </section>
 
 <section class="how" id="how">
   <div class="wrap">
     <h2>How I work</h2>
-    <p class="what">I decide what gets built, how it’s designed and how it runs. Claude writes much of the code with me, at work and on my own projects.</p>
+    <p class="what">I start with an idea and then establish all the parameters and needs. I then use AI to aid me in creating the necessary code.</p>
     <div class="cols">
-      <div><h3>I make the design decisions</h3><p>In the assistant, I had ordinary code do the watching and kept Claude for the emails that rules can’t judge. That decision is what keeps it cheap to run.</p></div>
-      <div><h3>AI gets limits first</h3><p>The assistant’s Claude has no tools and a daily cap on calls. In Fitness Sync, Claude drafts changes to my routine and I review them.</p></div>
-      <div><h3>Releases are automatic</h3><p>A push to the assistant runs its tests, builds an image and deploys it to my server.</p></div>
-      <div><h3>I run what I build</h3><p>These projects run on my own hardware, every day. Watchdogs, backups and stale-data checks tell me when something breaks.</p></div>
+      <div><h3>I use AI selectively</h3><p>To keep projects economical, I use AI only where most appropriate. I will default to basic code whenever possible.</p></div>
+      <div><h3>I set limits on AI</h3><p>I do not let AI run without checks. In the assistant I built, the AI does not have tools and does have a daily cap on calls. In Fitness Sync, AI will draft changes to my routine that I ultimately have to review and approve.</p></div>
+      <div><h3>I automate releases</h3><p>When I change the assistant’s code, it is automatically tested, packaged, and installed on my server.</p></div>
+      <div><h3>I run what I build</h3><p>I run all my personal systems on my own hardware with watchdogs, backups, and stale-data checks to alert me to any issues.</p></div>
     </div>
   </div>
 </section>
@@ -212,7 +212,7 @@
   <p><b>Frank Zotynia</b></p>
   <p><a href="https://www.linkedin.com/in/frankzotynia">linkedin.com/in/frankzotynia</a></p>
   <p><a href="https://github.com/frankzotynia10">github.com/frankzotynia10</a></p>
-  <p class="fine">Personal projects are not affiliated with Corsair, Garmin, Zwift, Strava, Hevy, Discord or Anthropic.</p>
+  <p class="fine">Personal projects are not affiliated with Corsair, Garmin, Zwift, Strava, Hevy, Discord, or Anthropic.</p>
 </footer>
 </body>
 </html>
