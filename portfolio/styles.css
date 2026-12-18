@@ -12,7 +12,7 @@ body { margin: 0; background: var(--paper); color: var(--ink); font: 17px/1.6 Ar
 img { display: block; max-width: 100%; height: auto; }
 figure { margin: 0; }
 figcaption { font-size: 14px; color: var(--soft); margin-top: 14px; }
-p { margin: 0 0 1em; max-width: 64ch; }
+p { margin: 0 0 1em; max-width: 64ch; text-wrap: pretty; }
 a { color: var(--link); text-underline-offset: .2em; }
 a:hover { text-decoration-thickness: 2px; }
 a:focus-visible { outline: 3px solid var(--link); outline-offset: 3px; border-radius: 2px; }
@@ -36,7 +36,7 @@ nav .name { font-weight: 750; font-stretch: 112%; }
 .screen img { width: 100%; border-radius: clamp(6px, .8vw, 12px); }
 
 .group { padding-top: clamp(48px, 6vw, 88px); }
-.group p { margin: 12px 0 0; color: var(--soft); }
+.group p { margin: 12px 0 0; max-width: none; color: var(--soft); }
 .group + .project { padding-top: clamp(32px, 4vw, 56px); }
 #own .group { padding-block: clamp(44px, 5vw, 76px); }
 .bars p { margin: 0 0 10px; font-weight: 650; }
@@ -56,7 +56,7 @@ nav .name { font-weight: 750; font-stretch: 112%; }
 .cols p:last-child, .cols ul:last-child { margin-bottom: 0; }
 .cols ul { margin: 0; padding-left: 1.2em; }
 .cols li { margin-top: .25em; }
-.tech { color: var(--soft); font-size: 15px; }
+.tech { max-width: none; color: var(--soft); font-size: 15px; }
 .links a { display: inline-flex; align-items: center; min-height: 44px; font-weight: 650; }
 #main > .project.wrap + .project.wrap, #fitness + .project.wrap { padding-top: 0; }
 
